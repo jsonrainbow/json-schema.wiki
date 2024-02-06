@@ -3,5 +3,5 @@ The `justinrainbow/json-schema` package allows you to validate your JSON documen
 
 # Examples
 * Validate using a online schema `@todo create page and link here`
-* Validate using a schema on disk `@todo create page and link here`
+* [Validate using a schema on disk](https://github.com/justinrainbow/json-schema/wiki/Validate-using-a-schema-on-disk)
 * [Validate using an inline schema](https://github.com/justinrainbow/json-schema/wiki/Validate-using-an-inline-schema)
