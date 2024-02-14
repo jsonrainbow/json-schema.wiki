@@ -10,3 +10,7 @@ The `README.md` [[link]](https://github.com/justinrainbow/json-schema/blob/maste
 
 # Contents of this Wiki
 Currently the Wiki is used to have some more in depth overview about functionalities and examples on how to use them. For an overview of the available examples see [this page](https://github.com/justinrainbow/json-schema/blob/master/README.md)
+
+# Helpful links
+- https://json-schema.org/ the official website of json-schema
+- https://jsonschemalint.com/ for checking for schema validity and data validity (according to schema)
