@@ -1,5 +1,5 @@
 # About
-This library offers a PHP implementation for validating `JSON` documents against a given `Schema` with support for `Schemas` of **Draft-3** or **Draft-4**. 
+This library offers a PHP implementation for validating `JSON` documents against a given `Schema` with support for `Schemas` of **Draft-3**, **Draft-4**, **Draft-6**, **Draft-7** or **Draft-2019-09**. 
 
 Features of newer Drafts might not be supported. See the [Table of All Versions of Everything](https://json-schema.org/specification-links.html#table-of-all-versions-of-everything) page on the JSON schema website to get an overview of all existing Drafts.
 
