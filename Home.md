@@ -15,3 +15,4 @@ Currently the Wiki is used to have some more in depth overview about functionali
 - https://json-schema.org/ the official website of json-schema
 - https://json-schema.org/slack to join the JSON Schema Community in Slack
 - https://jsonschemalint.com/ for checking for schema validity and data validity (according to schema)
+- https://github.com/bowtie-json-schema/php-justinrainbow-json-schema for the Bowtie test harness implementation of this library
